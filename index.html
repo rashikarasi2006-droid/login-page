@@ -1,107 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Search Box</title>
-    <style>
-        body {
-            display: flex;
-            height: 100vh;
-            justify-content: center;
-            align-items: center;
-            background-color: #f4f4f4;
-            font-family: Arial, sans-serif;
-        }
+  <meta charset="UTF-8">
+  <title>Search Box (Formspree)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
 
-        .search-box {
-            background: white;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
+    .search-box {
+      display: flex;
+      background: #ffffff;
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
 
-        input[type="text"] {
-            width: 250px;
-            padding: 10px;
-            font-size: 16px;
-        }
+    .search-box input {
+      border: none;
+      padding: 14px 18px;
+      font-size: 16px;
+      outline: none;
+      width: 260px;
+    }
 
-        button {
-            padding: 10px 15px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-    </style>
+    .search-box button {
+      border: none;
+      background-color: #0066ff;
+      color: white;
+      padding: 14px 22px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .search-box button:hover {
+      background-color: #0052cc;
+    }
+  </style>
 </head>
 <body>
 
-    <form 
-        action="<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Search Box</title>
-    <style>
-        body {
-            display: flex;
-            height: 100vh;
-            justify-content: center;
-            align-items: center;
-            background-color: #f4f4f4;
-            font-family: Arial, sans-serif;
-        }
-
-        .search-box {
-            background: white;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-
-        input[type="text"] {
-            width: 250px;
-            padding: 10px;
-            font-size: 16px;
-        }
-
-        button {
-            padding: 10px 15px;
-            font-size: 16px;
-            cursor: pointer;
-        }
-    </style>
-</head>
-<body>
-
-    <form 
-        action="https://formspree.io/f/xojaevjr" 
-        method="POST" 
-        class="search-box">
-
-        <input 
-            type="text" 
-            name="search_input" 
-            placeholder="Enter your search text"
-            required>
-
-        <button type="submit">Search</button>
-
-    </form>
-
-</body>
-</html>" 
-        method="POST" 
-        class="search-box">
-
-        <input 
-            type="text" 
-            name="search_input" 
-            placeholder="Enter your search text"
-            required>
-
-        <button type="submit">Search</button>
-
-    </form>
+  <form
+    class="search-box"
+    action="https://formspree.io/f/xaqwkdvn"
+    method="POST"
+  >
+    <input
+      type="text"
+      name="search_query"
+      placeholder="Search..."
+      required
+    >
+    <button type="submit">Search</button>
+  </form>
 
 </body>
 </html>
+
+           
